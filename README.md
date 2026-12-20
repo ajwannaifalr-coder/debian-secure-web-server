@@ -22,6 +22,9 @@ sudo systemctl enable --now fail2ban
 
 ## Screenshots
 (see below)
+![Website](website.png)
+![Firewall](ufw.png)
+![Fail2ban](fail2ban.png)
 
 ## Skills
 Linux, Debian, Nginx, UFW, Fail2ban, Server Hardening
